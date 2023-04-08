@@ -1,27 +1,39 @@
-# Architecture 
 
-## Architecture 
+# Architecture 
 
 - This page gives highlights the key architecture of the SoarNego application. Those who are wishing to get a better understanding of the application should attempt to work through the files and directories that are listed here. 
 
 ## SoarNego: Core files to understand the SoarNego application. 
 
-## Frontend Pages: 3
+## Frontend Pages: 
 
 # Editor 
 
 ### Editor: 
-- 
+- The editor is the core of the SoarNego application. This is where changes to files occur where one can make modifications to all styling as well as load in files to edit. 
+- Files that are loaded in are saved to the Database and can be used/modified at a later point in time. 
+- The editor code can be found here: [Editor](https://github.com/umple/SoarNego/blob/main/frontend/frontend-nego/src/SoarNego/Editor.jsx)
 
 ### Providers 
+- The providers folder gives us access to the different services of the application. We have the FileExplorerContext [Here](https://github.com/umple/SoarNego/blob/main/frontend/frontend-nego/src/SoarNego/providers/FileExporerContext.jsx) this is where the context for our file explorer is positioned. 
+- ShowDiffContext is where the logic for our seePrevious feature is stored: [ShowDiff](https://github.com/umple/SoarNego/blob/main/frontend/frontend-nego/src/SoarNego/ShowDiffContext.jsx)
+- UserProvider provides us the context on if our users are logged in, if the user is authenticated and if we need tot clear and authenticated user. [User Provider](https://github.com/umple/SoarNego/blob/main/frontend/frontend-nego/src/SoarNego/providers/UserProvider.jsx)
 
 ### Remirrior Components 
+- This is where the components that are imported from remirror are stored in order to be used, this includes Font Size, Highlights, and Line Height. This can be modified in order to add more components if necessary. 
+- [Remirror Components](https://github.com/umple/SoarNego/tree/main/frontend/frontend-nego/src/SoarNego/remirrorComponents)
 
 ### Custom Components 
+- If a built in component is not available it is possible to build a custom component in order to use. The Custom components folder is where such components are stored in order to be used. One such example of this is the ToggleListItemExtension which is currently being used in order to return a bullet list of items. [Toggle List](https://github.com/umple/SoarNego/blob/main/frontend/frontend-nego/src/SoarNego/remirrorCustomExtensions/ToggleListItemExtension.jsx)
+- [Custom Components](https://github.com/umple/SoarNego/tree/main/frontend/frontend-nego/src/SoarNego/remirrorCustomExtensions)
 
 ### File Explorer 
+- The file explorer is where the file is read in so that it can be used and modified on the editor. This is also where the code to convert a docx to html is located (line 42). 
+- [File Explorer](https://github.com/umple/SoarNego/blob/main/frontend/frontend-nego/src/SoarNego/FileExplorerPane.jsx) 
 
 ### See Previous Feature 
+- This is one of the main features of the SoarNego application. It will allow a user to take a file and see the previous versions of said file on the right side of the editor. One is able to see what changes were made as highlighted in green for additions and red for subtractions respectively.
+- seePrevious [See Previous](https://github.com/umple/SoarNego/blob/main/frontend/frontend-nego/src/SoarNego/SeePrevious.jsx)
 
 ### SoarNego App Pages 
 - Pages for displaying the application can be found here: 
