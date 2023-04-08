@@ -24,7 +24,7 @@
 ### See Previous Feature 
 
 ### SoarNego App Pages 
-[Application Display page] () 
+[Application Display page] (https://github.com/umple/SoarNego/tree/main/frontend/frontend-nego/src/dataFiles) 
 
 ### Login and Signup 
 
