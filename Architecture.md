@@ -24,7 +24,7 @@
 ### See Previous Feature 
 
 ### SoarNego App Pages 
-[Application Display page] (https://github.com/umple/SoarNego/tree/main/frontend/frontend-nego/src/dataFiles) 
+[Application Display page] () 
 
 ### Login and Signup 
 
@@ -39,5 +39,5 @@
 
 ### DataFiles
 - Datafiles is where you are able to load in the files that you would like to use in the editor. This can be in a docx or a .json format. This folder was included for easy navigation while trying to edit with the application. 
-[DataFiles can be found here](https://github.com/SoarNego/frontend/frontend-nego/src/dataFiles)
+[DataFiles can be found here](https://github.com/umple/SoarNego/tree/main/frontend/frontend-nego/src/dataFiles)
 
