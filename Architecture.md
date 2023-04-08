@@ -49,15 +49,18 @@
 ## Application 
 
 ### Application 
+- The main class for launching the application using java. [Application](https://github.com/umple/SoarNego/blob/main/backend/restful-web-services1.0/src/main/java/com/bankend/restfulwebservices10/Application.java)
 
-### Config 
+### Config
+- Config contains our classes that are invovled with our authentication services using JwtAuthentication. [Config](https://github.com/umple/SoarNego/tree/main/backend/restful-web-services1.0/src/main/java/com/bankend/restfulwebservices10/soarnego/config)
+- JwtAuthenticationFilter intercepts incoming HTTP requests and authenticates if the user token is valid. [Here](https://github.com/umple/SoarNego/blob/main/backend/restful-web-services1.0/src/main/java/com/bankend/restfulwebservices10/soarnego/config/JwtAuthenticationFilter.java)
+- JwtService extracts username from the token and generates a new token for a user as well as validation and assignment of a key. [Jwt service](https://github.com/umple/SoarNego/blob/main/backend/restful-web-services1.0/src/main/java/com/bankend/restfulwebservices10/soarnego/config/JwtService.java)
 
 ### Model 
+- Model is where we define our entities and fields. [Model](https://github.com/umple/SoarNego/tree/main/backend/restful-web-services1.0/src/main/java/com/bankend/restfulwebservices10/soarnego/model)
 
 ### Controller 
-
-
-
+- The controller is where we make our main calls to the api. [Controller](https://github.com/umple/SoarNego/tree/main/backend/restful-web-services1.0/src/main/java/com/bankend/restfulwebservices10/soarnego/controller)
 
 # DataFiles
 
