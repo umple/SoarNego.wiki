@@ -11,7 +11,8 @@
 
 ### Editor: 
 - The editor is the core of the SoarNego application. This is where changes to files occur where one can make modifications to all styling as well as load in files to edit. 
-- Files that are loaded in are saved to the Database and can be used/modified at a later point in time. 
+- The library that the editor is using is Remirror: Remirror is an open-source library for building text editors using web technology. It is built on top of ProseMirror, which is a well-known toolkit for creating web-based text editors that support collaborative editing, complex formatting, and extensible functionality. 
+- Remirror aims to simplify the process of creating custom text editors by providing a React-based framework that abstracts away some of the complexities of working directly with ProseMirror. It offers a set of high-level components, hooks, and utilities for building feature-rich text editors tailored to specific use cases.
 - The editor code can be found here: [Editor](https://github.com/umple/SoarNego/blob/main/frontend/frontend-nego/src/SoarNego/Editor.jsx)
 
 ### Providers 
