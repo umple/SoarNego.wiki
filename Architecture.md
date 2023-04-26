@@ -1,7 +1,7 @@
 
 # Architecture 
 
-- This page gives highlights the key architecture of the SoarNego application. Those who are wishing to get a better understanding of the application should attempt to work through the files and directories that are listed here. 
+- This page highlights the key architecture of the SoarNego application. Those who are wishing to get a better understanding of the application should attempt to work through the files and directories that are listed here. 
 
 ## SoarNego: Core files to understand the SoarNego application. 
 
