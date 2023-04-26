@@ -19,7 +19,7 @@
 ### Providers 
 - The providers folder gives us access to the different services of the application. We have the FileExplorerContext [Here](https://github.com/umple/SoarNego/blob/main/frontend/frontend-nego/src/SoarNego/providers/FileExporerContext.jsx) this is where the context for our file explorer is positioned. 
 - ShowDiffContext is where the logic for our seePrevious feature is stored: [ShowDiff](https://github.com/umple/SoarNego/blob/main/frontend/frontend-nego/src/SoarNego/ShowDiffContext.jsx)
-- UserProvider provides us the context on if our users are logged in, if the user is authenticated and if we need tot clear and authenticated user. [User Provider](https://github.com/umple/SoarNego/blob/main/frontend/frontend-nego/src/SoarNego/providers/UserProvider.jsx)
+- UserProvider provides us the context on if our users are logged in, if the user is authenticated and if we need to clear and authenticated user. [User Provider](https://github.com/umple/SoarNego/blob/main/frontend/frontend-nego/src/SoarNego/providers/UserProvider.jsx)
 
 ### Remirrior Components 
 - This is where the components that are imported from remirror are stored in order to be used, this includes Font Size, Highlights, and Line Height. This can be modified in order to add more components if necessary. 
